@@ -11,6 +11,7 @@
 #
 set -euo pipefail
 cd "$(dirname "$0")/.."
+export PYTHONPATH="$PWD"  # config.yaml loads kiwihacks_octodns.py from here
 
 if [ ! -f .env ]; then
   echo "No .env found. Copy .env.example to .env and add your Cloudflare token."

@@ -32,6 +32,12 @@ concurrency:
   group: dns-apply
   cancel-in-progress: false
 
+# config.yaml loads the Cloudflare provider from kiwihacks_octodns.py, so octoDNS
+# needs the checkout on its import path. Relative, so a step running in base/
+# uses base/'s copy.
+env:
+  PYTHONPATH: .
+
 jobs:
   sync:
     runs-on: ubuntu-latest

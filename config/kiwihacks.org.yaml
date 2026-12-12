@@ -21,6 +21,7 @@
     ttl: 300
     type: TXT
     values:
+    - MS=ms20312057
     - _vercel vc-domain-verify=internal.kiwihacks.org,9853c18ba74f7172fc4c
     - google-site-verification=2EUv-D2ILqSFpogZUseybnbfcmpn-gJ85ijcFaOLMEI
     - google-site-verification=xm7GffdTxMM0ammMtcOBQlMNwHV2sByz1Yikj8lxLXE

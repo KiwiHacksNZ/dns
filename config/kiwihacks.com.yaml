@@ -19,6 +19,7 @@
     values:
     - anthropic-domain-verification-mk7hhk=J1QHUaAq6moACSRYPOEwP62xj
     - google-site-verification=8pcoYQ9V2W8-OnrcNNJFLS81_nBlQ69cq8x46v0xDjs
+    - google-site-verification=wQPmI3upI8WTgO9aSFah9E2RqwbxdUcd2OBONDt2t0c
     - v=spf1 include:_spf.google.com ~all
 _dmarc:
   octodns:
@@ -68,7 +69,9 @@ google._domainkey:
       auto-ttl: true
   ttl: 300
   type: TXT
-  value: v=DKIM1\;k=rsa\;p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuRNxGoNgte3T1d1D8GyDlXP0OrWGa3VyPFPze815ZFuRI/AF6gzojbrYnmH60AKkY8HkNeLdTTlxm8HGMsfIUCbjQGnq7LLkigjwrjfDTbO2/UlQx0KJiHuge+1v9ZzLqleZrhC/1t0N2Ze3sIUMLcz0HX3Qq0x+W5Q3JSFZk+T/yAUI8fBThkGEcxFpdC2d/3KBRXPcNUBPTz/SZ2LAwNxzD2nZcYNr2PYiEHiVwJDMIsZlgGALggPx4JdbTNEraRoWZFs1KWRxCLlKhoEynr9tBSc33W8MieaZVTwyl+l/LLuRa6HvkzRL4yK5WgKw7fZNfCWMbShp/D4eXAP2cQIDAQAB
+  values:
+  - v=DKIM1\;k=rsa\;p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnhMJd8ikpaNbk5FGITtEIqcsNhszJegG55FnBnZHrUKL5m30bMUgGLXXkmYpfmwOXgUWc10S1ZuCx2lb84iaV0S2AFUY9Gm03lUdO5zkVVXmj4WFOeVkAJSh83POxWZY1XTSsgBy2ZvPPyhLp3jxL4yXZ0pH/Fy7mW/E3T1doDs5YyFmPzD4P3hx8sd3ccUPz5D9MGx90Z0xNogLoF4x2hue/M8jrsRk5zZpddPPaksf25VCtgmMx/mOLJoZn8F5kgkEvRJ1j3MQz6YRskNDQB6nPaOtQlH1qxu26X9E22qv+hNlJgvkYvJV6kgOui6XkqvuZwnLQWT88XikxmF8KQIDAQAB
+  - v=DKIM1\;k=rsa\;p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAuRNxGoNgte3T1d1D8GyDlXP0OrWGa3VyPFPze815ZFuRI/AF6gzojbrYnmH60AKkY8HkNeLdTTlxm8HGMsfIUCbjQGnq7LLkigjwrjfDTbO2/UlQx0KJiHuge+1v9ZzLqleZrhC/1t0N2Ze3sIUMLcz0HX3Qq0x+W5Q3JSFZk+T/yAUI8fBThkGEcxFpdC2d/3KBRXPcNUBPTz/SZ2LAwNxzD2nZcYNr2PYiEHiVwJDMIsZlgGALggPx4JdbTNEraRoWZFs1KWRxCLlKhoEynr9tBSc33W8MieaZVTwyl+l/LLuRa6HvkzRL4yK5WgKw7fZNfCWMbShp/D4eXAP2cQIDAQAB
 jumbotron:
   octodns:
     cloudflare:
