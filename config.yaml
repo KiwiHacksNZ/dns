@@ -32,7 +32,10 @@ providers:
 
   # Cloudflare is what the zones actually look like right now.
   cloudflare:
-    class: octodns_cloudflare.CloudflareProvider
+    # The stock Cloudflare provider, with one fix for record sets whose values
+    # have different TTLs. See kiwihacks_octodns.py. Needs the repo root on
+    # PYTHONPATH, which the Makefile and the workflows set.
+    class: kiwihacks_octodns.StableTtlCloudflareProvider
     # API token, not the global API key. Scopes needed:
     #   Zone / Zone / Read   and   Zone / DNS / Edit
     # scoped to kiwihacks.org and kiwihacks.com only.

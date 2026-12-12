@@ -4,6 +4,9 @@ VENV  := .venv
 PY    := $(VENV)/bin/python
 OCTO  := $(VENV)/bin
 
+# config.yaml loads the Cloudflare provider from kiwihacks_octodns.py in this folder.
+export PYTHONPATH := $(CURDIR)
+
 .PHONY: help venv dump validate plan apply clean
 
 help:
