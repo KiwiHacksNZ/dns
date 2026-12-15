@@ -46,7 +46,7 @@ account:
       proxied: true
   ttl: 300
   type: CNAME
-  value: 6f219237-9a2f-4037-ba41-4974178d1eee.cfargotunnel.com.
+  value: 76450c2e-a314-405a-b304-11bdc26f9f18.cfargotunnel.com.
 beacons-infra:
   octodns:
     cloudflare:
@@ -54,7 +54,7 @@ beacons-infra:
       proxied: true
   ttl: 300
   type: CNAME
-  value: 6f219237-9a2f-4037-ba41-4974178d1eee.cfargotunnel.com.
+  value: 76450c2e-a314-405a-b304-11bdc26f9f18.cfargotunnel.com.
 control-mc:
   octodns:
     cloudflare:
@@ -79,6 +79,14 @@ jumbotron:
   ttl: 300
   type: CNAME
   value: cda4f5fa338598fa.vercel-dns-017.com.
+mcp-infra:
+  octodns:
+    cloudflare:
+      auto-ttl: true
+      proxied: true
+  ttl: 300
+  type: CNAME
+  value: 76450c2e-a314-405a-b304-11bdc26f9f18.cfargotunnel.com.
 mcp-mc:
   octodns:
     cloudflare:
@@ -87,14 +95,14 @@ mcp-mc:
   ttl: 300
   type: CNAME
   value: 7e06b207-ecae-434f-8df2-cca54cbd8cc5.cfargotunnel.com.
-mdm:
+mcphub-infra:
   octodns:
     cloudflare:
       auto-ttl: true
       proxied: true
   ttl: 300
   type: CNAME
-  value: 6f219237-9a2f-4037-ba41-4974178d1eee.cfargotunnel.com.
+  value: 76450c2e-a314-405a-b304-11bdc26f9f18.cfargotunnel.com.
 mesh-mc:
   octodns:
     cloudflare:
@@ -110,7 +118,7 @@ nest:
       proxied: true
   ttl: 300
   type: CNAME
-  value: 6f219237-9a2f-4037-ba41-4974178d1eee.cfargotunnel.com.
+  value: 76450c2e-a314-405a-b304-11bdc26f9f18.cfargotunnel.com.
 nocodb-infra:
   octodns:
     cloudflare:
@@ -118,7 +126,22 @@ nocodb-infra:
       proxied: true
   ttl: 300
   type: CNAME
-  value: 6f219237-9a2f-4037-ba41-4974178d1eee.cfargotunnel.com.
+  value: 76450c2e-a314-405a-b304-11bdc26f9f18.cfargotunnel.com.
+orchard-infra:
+  octodns:
+    cloudflare:
+      auto-ttl: true
+      proxied: true
+  ttl: 300
+  type: CNAME
+  value: 76450c2e-a314-405a-b304-11bdc26f9f18.cfargotunnel.com.
+pbx:
+  octodns:
+    cloudflare:
+      auto-ttl: true
+  ttl: 300
+  type: A
+  value: 169.58.107.98
 play:
   octodns:
     cloudflare:
@@ -133,23 +156,7 @@ podium-api-server-a:
       proxied: true
   ttl: 300
   type: CNAME
-  value: 6f219237-9a2f-4037-ba41-4974178d1eee.cfargotunnel.com.
-portainer-infra:
-  octodns:
-    cloudflare:
-      auto-ttl: true
-      proxied: true
-  ttl: 300
-  type: CNAME
-  value: 6f219237-9a2f-4037-ba41-4974178d1eee.cfargotunnel.com.
-redeploy-infra:
-  octodns:
-    cloudflare:
-      auto-ttl: true
-      proxied: true
-  ttl: 300
-  type: CNAME
-  value: 6f219237-9a2f-4037-ba41-4974178d1eee.cfargotunnel.com.
+  value: 76450c2e-a314-405a-b304-11bdc26f9f18.cfargotunnel.com.
 sign:
   octodns:
     cloudflare:
@@ -157,7 +164,14 @@ sign:
       proxied: true
   ttl: 300
   type: CNAME
-  value: 6f219237-9a2f-4037-ba41-4974178d1eee.cfargotunnel.com.
+  value: 76450c2e-a314-405a-b304-11bdc26f9f18.cfargotunnel.com.
+sms:
+  octodns:
+    cloudflare:
+      auto-ttl: true
+  ttl: 300
+  type: A
+  value: 169.58.107.98
 vote:
   octodns:
     cloudflare:

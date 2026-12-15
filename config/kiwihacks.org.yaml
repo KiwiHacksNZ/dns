@@ -58,6 +58,13 @@ _dmarc:
   ttl: 300
   type: TXT
   value: v=DMARC1\; p=none\; rua=mailto:dmarc@kiwihacks.org
+_gh-kiwihacksnz-o:
+  octodns:
+    cloudflare:
+      auto-ttl: true
+  ttl: 300
+  type: TXT
+  value: 9df192e052
 _loops-verification:
   ttl: 600
   type: TXT
@@ -71,6 +78,14 @@ _vercel:
   values:
   - vc-domain-verify=nova.kiwihacks.org,4f0f87d948361df31064
   - vc-domain-verify=vote.kiwihacks.org,984d0df8c86c890d2691
+banner:
+  octodns:
+    cloudflare:
+      auto-ttl: true
+      proxied: true
+  ttl: 300
+  type: A
+  value: 192.0.2.1
 beacons:
   octodns:
     cloudflare:
